@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: white;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    color: white;
+    background: #e3181f;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-xs font-bold tracking-[.18em] text-[#b20f16] uppercase;
+  }
+
+  .section-title {
+    @apply text-[clamp(2.2rem,4vw,3.8rem)] leading-[1.04] font-bold tracking-[-.04em] text-[#751015];
+  }
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-reveal {
+  animation: heroReveal 850ms cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.category-card {
+  transition: transform 220ms ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-reveal {
+    animation: none;
+  }
+
+  .category-card {
+    transition: none;
+  }
+}
