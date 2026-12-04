@@ -1,47 +1,41 @@
-import { CheckCircle2 } from 'lucide-react'
-
-const strengths = [
-  'Over a decade in international trade',
-  'Local and regional supplier network',
-  'Mixed-shipment coordination',
-  'Market-focused brand distribution',
-]
-
-export function Network() {
+export default function Network() {
   return (
-    <section className="bg-white py-20 lg:py-24">
-      <div className="mx-auto grid max-w-[1160px] gap-12 px-6 lg:grid-cols-2 lg:items-center">
-        <div>
-          <p className="eyebrow">Our network</p>
-          <h2 className="section-title mt-4">Your needs, first.</h2>
-          <p className="mt-6 leading-7 text-[#6d645e]">
-            Ordering with Dolmark is not just a transaction—it is a working partnership.
-            Whatever your market requires, we coordinate sourcing and shipment around your
-            priorities.
-          </p>
-          <ul className="mt-7">
-            {strengths.map((strength) => (
-              <li
-                key={strength}
-                className="flex items-center gap-3 border-b border-[#eadfda] py-3 text-sm font-medium"
-              >
-                <CheckCircle2 size={18} className="shrink-0 text-[#b31319]" />
-                {strength}
-              </li>
-            ))}
-          </ul>
+    <main className=" bg-[#fffaf4] px-6 py-16 text-[#1c1c1c] sm:px-10 lg:px-16">
+      <section className="mx-auto w-full max-w-6xl ">
+        <div className="flex flex-col gap-14 lg:flex-row lg:items-start lg:justify-between lg:gap-24">
+          <div className="max-w-2xl">
+            <p className="mb-6 text-lg font-regular font-montserrat tracking-[0.18em] text-[#c45135] uppercase">
+              Our network
+            </p>
+            <h1 className="text-5xl leading-[1.09] font-nunito font-regular tracking-[-0.045em] sm:text-6xl lg:text-7xl">
+              Your needs,
+              <br />
+              Always first.
+            </h1>
+          </div>
+
+          <div className="max-w-md lg:pt-8">
+            <p className="text-2xl leading-8 text-[#5f5c57]">
+              Ordering with Dolmark is more than a transaction. We work around your market,
+              coordinating sourcing and shipment with care.
+            </p>
+            <p className="mt-8 text-lg font-medium text-[#1c1c1c]">
+              Source <span className="mx-3 text-[#b8b4ad]">—</span> Consolidate
+              <span className="mx-3 text-[#b8b4ad]">—</span> Distribute
+            </p>
+          </div>
         </div>
-        <div className="relative min-h-[430px] bg-[#f3c23c] p-8 sm:p-12">
-          <div className="absolute top-0 right-0 h-24 w-24 border-t-[24px] border-r-[24px] border-white" />
-          <p className="text-sm font-bold tracking-[.14em] text-[#821016] uppercase">Established experience</p>
-          <p className="mt-5 text-7xl font-bold tracking-[-.07em] text-[#821016]">10+</p>
-          <p className="mt-1 text-xl font-bold text-[#821016]">years in international trade</p>
-          <p className="mt-8 max-w-sm leading-7 text-[#5b4514]">
-            A strong regional network allows us to source, consolidate and distribute
-            efficiently—helping suppliers and principals reach more customers.
+
+        <div className="mt-20 flex flex-col justify-between gap-8 pt-2 sm:flex-row sm:items-end lg:mt-28">
+          <p className="max-w-md text-xl leading-6 text-[#77736d]">
+            A trusted regional network helping suppliers and principals reach more customers.
           </p>
+          <div className="flex items-baseline gap-4">
+            <span className="text-5xl font-medium tracking-[-0.05em]">10+</span>
+            <span className="text-2xl text-[#77736d]">years in international trade</span>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
   )
 }

@@ -1,4 +1,4 @@
-import { ArrowUpRight, Building2, Mail, MapPin, Phone } from 'lucide-react'
+import { Building2, Mail, MapPin, Phone } from 'lucide-react'
 
 const details = [
   {
@@ -16,16 +16,16 @@ const details = [
   },
 ]
 
-export function Contact() {
+export function Cta() {
   return (
-    <section id="contact" className="bg-[#a81117] text-white">
+    <section id="contact" className="bg-[#861015] text-white">
       <div className="mx-auto max-w-[1160px] px-6 py-16 lg:py-20">
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div className="grid gap-72 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="text-sm font-bold tracking-[.2em] text-[#ffc928] uppercase">
+            <p className="text-lg font-dm-sans font-regular tracking-[.2em] text-[#ffc928] uppercase">
               Locate us
             </p>
-            <h2 className="mt-4 max-w-2xl text-[clamp(2.4rem,4vw,4.5rem)] leading-[1] font-bold tracking-[-.04em]">
+            <h2 className="mt-4 max-w-2xl text-[clamp(4rem,6vw,6.5rem)] leading-[1] font-light font-nunito tracking-[-.04em]">
               Let’s talk business.
             </h2>
           </div>
@@ -38,17 +38,13 @@ export function Contact() {
                 rel="noreferrer"
                 className="group grid grid-cols-[32px_1fr_auto] items-center gap-4 border-b border-white/20 py-4"
               >
-                <Icon size={21} className="text-[#ffc928]" />
+                <Icon size={24} className="text-[#ffc928]" />
                 <span>
-                  <span className="block text-xs font-bold tracking-[.15em] text-white/55 uppercase">
+                  <span className="block text-md font-bold tracking-[.15em] text-white/85 uppercase">
                     {label}
                   </span>
-                  <span className="mt-1 block font-semibold">{value}</span>
+                  <span className="mt-1 block font-semibold text-lg">{value}</span>
                 </span>
-                <ArrowUpRight
-                  size={19}
-                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-                />
               </a>
             ))}
             <div className="mt-7 flex items-center gap-4 text-sm text-white/65">

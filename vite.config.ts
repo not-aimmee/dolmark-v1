@@ -12,7 +12,7 @@ const siteConfiguration: FigmaSiteConfiguration = fs.existsSync(siteConfiguratio
       title: 'Dolmark | Global Merchandise Exporters',
       description: 'Singapore-based exporters of food, beverages, household products and general merchandise.',
       language: 'en',
-      icons: { icon: '/favicon.svg' },
+      icons: { icon: '/dolmark-logo.svg' },
     }
 
 

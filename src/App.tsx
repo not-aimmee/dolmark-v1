@@ -1,8 +1,8 @@
-import { Contact } from './components/Contact'
+import { Cta } from './components/Cta'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
-import { Network } from './components/Network'
+import  Network from './components/Network'
 import { ProductCategories } from './components/ProductCategories'
 import { Services } from './components/Services'
 
@@ -15,7 +15,7 @@ export default function App() {
         <Services />
         <ProductCategories />
         <Network />
-        <Contact />
+        <Cta />
       </main>
       <Footer />
     </div>
