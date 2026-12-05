@@ -1,23 +1,39 @@
-import { Cta } from './components/Cta'
-import { Footer } from './components/Footer'
-import { Header } from './components/Header'
 import { Hero } from './components/Hero'
-import  Network from './components/Network'
+import Network from './components/Network'
 import { ProductCategories } from './components/ProductCategories'
 import { Services } from './components/Services'
+import { Cta } from './components/Cta'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { SiteLayout } from './layouts/SiteLayout'
+import { ProductsPage } from './pages/ProductsPage'
+import { CategoryPage } from './pages/CategoryPage'
+import { ProductDetailPage } from './pages/ProductDeatilPage'
+import { NotFoundPage } from './pages/NotFoundPage'
+
+function HomePage() {
+  return (
+    <>
+      <Hero />
+      <Services />
+      <ProductCategories />
+      <Network />
+      <Cta />
+    </>
+  )
+}
 
 export default function App() {
   return (
-    <div className="min-h-screen overflow-hidden bg-[#fffdf9] text-[#251f1c]">
-      <Header />
-      <main>
-        <Hero />
-        <Services />
-        <ProductCategories />
-        <Network />
-        <Cta />
-      </main>
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<SiteLayout />}>
+          <Route index element={<HomePage />} />
+          <Route path="products" element={<ProductsPage />} />
+          <Route path="products/:categorySlug" element={<CategoryPage />} />
+          <Route path="products/:categorySlug/:productSlug" element={<ProductDetailPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   )
 }

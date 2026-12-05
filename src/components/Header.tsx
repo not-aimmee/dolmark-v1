@@ -1,12 +1,13 @@
 import { Menu } from 'lucide-react'
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 const links = [
-  { label: 'About', href: '#about' },
-  { label: 'What we do', href: '#services' },
-  { label: 'Products Gallery', href: '#products' },
-  { label: 'Request A Quote', href: '#contact' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '/#about' },
+  { label: 'What we do', href: '/#services' },
+  { label: 'Products Gallery', href: '/products' },
+  { label: 'Request A Quote', href: '/#contact' },
+  { label: 'Contact', href: '/#contact' },
 ]
 
 export function Header() {
@@ -15,7 +16,7 @@ export function Header() {
   return (
     <header className="relative z-50 border-b border-[#eee] bg-white">
       <div className="mx-auto flex h-28 max-w-[1400px] items-center justify-between px-6 md:h-32 md:gap-10">
-        <a href="#" aria-label="Dolmark home" className="flex shrink-0 items-center gap-3">
+        <Link to="/" aria-label="Dolmark home" className="flex shrink-0 items-center gap-3">
           <img
             src="/images/dolmark-logo.png"
             alt="Dolmark"
@@ -29,11 +30,11 @@ export function Header() {
             <span className="text-[34px] font-nunito font-regular leading-[0.95] tracking-[-0.04em] text-[#8e1015] md:text-[48px]">
               Dolmark
             </span>
-            <span className="mt-1 text-[11px] font-nunito font-regular tracking-[0.08em] text-[#555555] md:text-[14px]">
-              Global Merchandise Exporters
+            <span className=" ml-2 text-[18px] font-nunito font-regular tracking-[0.08em] text-[#555555] md:text-[32px]">
+              Exporter
             </span>
           </div>
-        </a>
+        </Link>
 
         {/* Desktop nav, now beside the logo */}
         <nav
@@ -41,13 +42,13 @@ export function Header() {
           aria-label="Main navigation"
         >
           {links.map((link) => (
-            <a
+            <Link
               key={link.label}
-              href={link.href}
+              to={link.href}
               className="border-r border-[#e4c7c8] px-5 text-[13px] font-semibold tracking-[.06em] text-[#8e1015] uppercase transition-colors last:border-0 last:pr-0 hover:text-[#e3181f] lg:px-8"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -65,14 +66,14 @@ export function Header() {
       {open && (
         <nav className="absolute inset-x-4 top-[116px] flex flex-col gap-1 border border-[#eee] bg-white p-3 shadow-xl md:hidden">
           {links.map((link) => (
-            <a
+            <Link
               key={link.label}
-              href={link.href}
+              to={link.href}
               onClick={() => setOpen(false)}
               className="rounded-md px-4 py-3 text-sm font-semibold hover:bg-[#fff4df]"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
       )}

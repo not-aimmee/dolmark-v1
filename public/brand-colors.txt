@@ -1,0 +1,7 @@
+red: #c7151c;
+          --wine: #861015;
+          --cream: #fff1cf;
+          --paper: #fffaf4;
+          --ink: #3d342f;
+orange / yellow : #ffc928
+black: #black

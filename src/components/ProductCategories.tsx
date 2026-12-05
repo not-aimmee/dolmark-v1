@@ -9,6 +9,7 @@ import {
   Hammer,
   PackageOpen,
 } from 'lucide-react'
+import { Link} from 'react-router-dom'
 
 const categories = [
   { icon: CookingPot, title: 'Food provisions', text: 'Pantry essentials and packaged foods', image: '/images/food.webp' },
@@ -47,18 +48,18 @@ export function ProductCategories() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-[1160px] px-6 text-center">
-        <div>
+      <div className="relative z-10 mx-auto max-w-[1160px] px-6 font-nunito text-center">
+        <div className="font-nunito">
           <p className={` transition-colors text-3xl duration-500 ${isActive ? '!text-white' : ''}`}>
             Our Catalogue
           </p>
-          <h2
+          <h1
             className={`section-title mx-auto mt-3 max-w-2xl transition-colors duration-500 ${
               isActive ? '!text-white' : ''
             }`}
           >
             Merchandise for every market.
-          </h2>
+          </h1>
           <p
             className={`mx-auto text-3xl mt-5 max-w-5xl leading-9 transition-colors duration-500 ${
               isActive ? 'text-white/90' : 'text-[#716861]'
@@ -95,12 +96,9 @@ export function ProductCategories() {
           ))}
         </div>
 
-        <a
-          href="#contact"
-          className="mt-14 inline-block rounded-xl bg-[#b31319] px-10 py-5 text-md font-montserrat font-regular tracking-[.08em] text-white uppercase transition-colors hover:bg-[#861015]"
-        >
-          Enquire about our catalogue
-        </a>
+        <Link to="/products"           className="mt-14 inline-block rounded-xl bg-[#b31319] px-10 py-5 text-md font-montserrat font-regular tracking-[.08em] text-white uppercase transition-colors hover:bg-[#861015]">  
+        Browse the full catalogue
+        </Link>
       </div>
     </section>
   )

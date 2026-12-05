@@ -84,7 +84,16 @@ p {
 .category-card:hover {
   transform: translateY(-5px);
 }
+.product-card{
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
 
+.product-card:hover{
+  transform: translateY(-4px);
+  box-shadow:0 18px 38px rgb(77 37 25 / 10%);
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -95,6 +104,10 @@ p {
   }
 
   .category-card {
+    transition: none;
+  }
+
+  .product-card {
     transition: none;
   }
 }

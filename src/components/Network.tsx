@@ -31,7 +31,7 @@ export default function Network() {
             A trusted regional network helping suppliers and principals reach more customers.
           </p>
           <div className="flex items-baseline gap-4">
-            <span className="text-5xl font-medium tracking-[-0.05em]">10+</span>
+            <span className="text-5xl font-medium tracking-[-0.05em]">25+</span>
             <span className="text-2xl text-[#77736d]">years in international trade</span>
           </div>
         </div>

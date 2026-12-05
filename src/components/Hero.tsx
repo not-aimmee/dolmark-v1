@@ -10,7 +10,7 @@ export function Hero() {
       <div className="relative z-10 mx-auto flex min-h-[500px] max-w-[1100px] items-center justify-center px-6 text-center md:min-h-[540px]">
         <div className="max-w-4xl text-white">
           <p className="mb-4 text-xl font-nunito font-light tracking-[.16em] uppercase">
-            Singapore-based exporters
+            Singapore-based exporter
           </p>
           <h1 className="text-[clamp(3.4rem,5.5vw,4.8rem)] leading-[1.14] font-regular font-montserrat tracking-[-.025em]">
             Your Trusted Gateway to Global Merchandise.
