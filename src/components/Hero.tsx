@@ -19,7 +19,7 @@ export function Hero() {
             Sourcing and exporting food, beverages, household products, consumer goods and
             plywood to markets around the world.
           </p>
-          <a href="#contact" className="mt-6 inline-block rounded-lg bg-[#991016] px-7 py-2.5 text-sm font-bold tracking-[.06em] uppercase shadow-lg transition-colors hover:bg-[#861015]">
+          <a href="/#contact" className="mt-6 inline-block rounded-lg bg-[#991016] px-7 py-2.5 text-sm font-bold tracking-[.06em] uppercase shadow-lg transition-colors hover:bg-[#861015]">
             Talk to us
           </a>
         </div>

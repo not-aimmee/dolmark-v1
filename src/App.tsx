@@ -7,8 +7,11 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { SiteLayout } from './layouts/SiteLayout'
 import { ProductsPage } from './pages/ProductsPage'
 import { CategoryPage } from './pages/CategoryPage'
-import { ProductDetailPage } from './pages/ProductDeatilPage'
+import { ProductDetailPage } from './pages/ProductDetailPage'
 import { NotFoundPage } from './pages/NotFoundPage'
+import { ScrollToTop } from './assets/ScrollToTop'
+import { AboutUsPage } from './pages/Aboutus'
+import { WhatWeDoPage } from './pages/WhatWeDo'
 
 function HomePage() {
   return (
@@ -25,9 +28,12 @@ function HomePage() {
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route element={<SiteLayout />}>
           <Route index element={<HomePage />} />
+          <Route path="about" element={<AboutUsPage />} />
+          <Route path="what-we-do" element={<WhatWeDoPage />} />
           <Route path="products" element={<ProductsPage />} />
           <Route path="products/:categorySlug" element={<CategoryPage />} />
           <Route path="products/:categorySlug/:productSlug" element={<ProductDetailPage />} />

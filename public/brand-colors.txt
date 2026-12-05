@@ -1,7 +1,7 @@
-red: #c7151c;
-          --wine: #861015;
-          --cream: #fff1cf;
-          --paper: #fffaf4;
-          --ink: #3d342f;
-orange / yellow : #ffc928
-black: #black
+--color-brand-red:    #c7151c;
+  --color-brand-wine:   #861015;
+  --color-brand-cream:  #fff1cf;
+  --color-brand-paper:  #fffaf4;
+  --color-brand-ink:    #3d342f;
+  --color-brand-yellow: #ffc928;
+  --color-brand-black:  #000000;

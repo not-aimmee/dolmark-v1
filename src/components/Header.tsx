@@ -3,8 +3,8 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 const links = [
-  { label: 'About', href: '/#about' },
-  { label: 'What we do', href: '/#services' },
+  { label: 'About', href: '/about' },
+  { label: 'What we do', href: '/what-we-do' },
   { label: 'Products Gallery', href: '/products' },
   { label: 'Request A Quote', href: '/#contact' },
   { label: 'Contact', href: '/#contact' },

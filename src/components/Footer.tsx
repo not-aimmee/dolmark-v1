@@ -11,28 +11,27 @@ import { FaFacebook, FaInstagram, FaLinkedin, FaWhatsapp } from 'react-icons/fa'
 const currentYear = new Date().getFullYear()
 
 const quickLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'What we do', href: '#services' },
-  { label: 'Products Gallery', href: '#products' },
-  { label: 'Request A Quote', href: '#contact' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '/about' },
+  { label: 'What we do', href: '/what-we-do' },
+  { label: 'Products Gallery', href: '/#products' },
+  { label: 'Request A Quote', href: '/#contact' },
+  { label: 'Contact', href: '/#contact' },
 ]
 
 const services = [
-  { label: 'Sourcing', href: '#services' },
-  { label: 'Consolidation', href: '#services' },
-  { label: 'Distribution', href: '#services' },
-  { label: 'Shipment coordination', href: '#services' },
+  { label: 'Sourcing', href: '/#services' },
+  { label: 'Consolidation', href: '/#services' },
+  { label: 'Distribution', href: '/#services' },
+  { label: 'Shipment coordination', href: '/#services' },
 ]
 
 const products = [
-  { label: 'Food provisions', href: '#products' },
-  { label: 'Beverages', href: '#products' },
-  { label: 'Consumer goods', href: '#products' },
-  { label: 'Household care', href: '#products' },
-  { label: 'Home products', href: '#products' },
-  { label: 'Plywood', href: '#products' },
-  { label: 'Mixed cargo', href: '#products' },
+  { label: 'Food provisions', href: '/products/food-provisions' },
+  { label: 'Beverages', href: '/products/beverages' },
+  { label: 'Household & consumer', href: '/products/household-consumer' },
+  { label: 'Plywood', href: '/products/plywood' },
+  { label: 'Hardware', href: '/products/hardware' },
+  { label: 'Food packaging', href: '/products/food-packaging' },
 ]
 
 const locations = ['Singapore'] // add the markets you serve
@@ -66,11 +65,11 @@ export function Footer() {
   }, [])
 
   return (
-    <footer ref={footerRef} className="bg-[#861015] text-[#fffaf4]">
+    <footer ref={footerRef} className="bg-[#000000] text-[#fffaf4]">
       {/* Tier 1: logo, quick links, locations, social */}
       <div className="mx-auto grid max-w-[1280px] grid-cols-1 gap-12 px-6 pt-16 pb-14 md:grid-cols-4 lg:px-8">
         <div>
-          <a href="#" aria-label="Dolmark home" className="inline-block">
+          <a href="/" aria-label="Dolmark home" className="inline-block">
             {/* White badge keeps the red logo visible on the red background */}
             <span className="inline-grid place-items-center rounded-lg bg-white px-5 py-3">
               <img src="/images/dolmark-logo.png" alt="Dolmark" className="h-12 w-auto" draggable={false} />
@@ -216,7 +215,7 @@ export function Footer() {
           type="button"
           aria-label="Back to top"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed right-8 bottom-24 z-50 grid h-14 w-14 place-items-center rounded-full border border-white/30 bg-[#b31319] text-white shadow-lg transition-all hover:scale-110 hover:bg-[#e3181f]"
+          className="fixed right-8 bottom-24 z-50 grid h-14 w-14 place-items-center rounded-full border border-white/30 bg-[#000000]/80 text-white shadow-lg transition-all hover:scale-110 hover:bg-[#e3181f]"
         >
           <ArrowUp size={20} />
         </button>

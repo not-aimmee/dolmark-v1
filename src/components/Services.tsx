@@ -257,7 +257,7 @@ export function Services() {
               We connect reliable suppliers with growing markets, handling every detail with
               clarity, care and more than a decade of experience.
             </p>
-            <a className="story-link" href="#contact">
+            <a className="story-link" href="/#contact">
               Work with us <span aria-hidden="true">→</span>
             </a>
           </div>

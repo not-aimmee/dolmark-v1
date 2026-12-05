@@ -1,25 +1,23 @@
 import { useState } from 'react'
 import {
-  Apple,
-  Armchair,
   Box,
+  ChefHat,
   Coffee,
   CookingPot,
   Droplets,
   Hammer,
-  PackageOpen,
+  Package,
 } from 'lucide-react'
 import { Link} from 'react-router-dom'
 
 const categories = [
-  { icon: CookingPot, title: 'Food provisions', text: 'Pantry essentials and packaged foods', image: '/images/food.webp' },
-  { icon: Coffee, title: 'Beverages', text: 'Everyday drinks for varied markets', image: '/images/beverages.webp' },
-  { icon: Apple, title: 'Consumer goods', text: 'Recognised household product brands', image: '/images/consumer.webp' },
-  { icon: Droplets, title: 'Household care', text: 'Practical products for daily living', image: '/images/household.webp' },
-  { icon: Armchair, title: 'Home products', text: 'Useful goods for modern homes', image: '/images/home.webp' },
-  { icon: Hammer, title: 'Plywood', text: 'Versatile sheets for trade supply', image: '/images/plywood.webp' },
-  { icon: Box, title: 'Mixed cargo', text: 'Flexible multi-category orders', image: '/images/cargo.webp' },
-  { icon: PackageOpen, title: 'And more', text: 'Sourced around your requirements', image: '/images/more.webp' },
+  { icon: CookingPot, title: 'Food provisions', text: 'Pantry essentials and packaged foods', image: '/images/food.webp', to:'/products/food-provisions' },
+  { icon: Coffee, title: 'Beverages', text: 'Everyday drinks for varied markets', image: '/images/beverages.webp', to:'/products/beverages' },
+  { icon: Droplets, title: 'Household & consumer', text: 'Recognised household product brands', image: '/images/home.webp', to:'/products/household-consumer' },
+  { icon: Hammer, title: 'Plywood', text: 'Versatile sheets for trade supply', image: '/images/plywood.webp', to:'/products/plywood' },
+  { icon: Box, title: 'Hardware', text: 'uPVC trunking and conduit products', image: '/images/hardware.webp', to:'/products/hardware' },
+  { icon: ChefHat, title: 'Food packaging', text: 'Foils, wraps, trays and bags', image: '/images/food-packaging.webp', to:'/products/food-packaging' },
+  { icon: Package, title: 'View full catalogue', text: 'Browse all available merchandise', image: '/images/consumer.webp', to:'/products' },
 ]
 
 export function ProductCategories() {
@@ -71,29 +69,25 @@ export function ProductCategories() {
         </div>
 
         <div className="mt-14 grid grid-cols-2 gap-y-12 sm:grid-cols-4 lg:grid-cols-8">
-          {categories.map(({ icon: Icon, title, text }, i) => (
-            <article
-              key={title}
-              tabIndex={0}
-              onMouseEnter={() => setActiveIndex(i)}
-              onMouseLeave={() => setActiveIndex(null)}
-              onFocus={() => setActiveIndex(i)}
-              onBlur={() => setActiveIndex(null)}
-              className="category-card group px-2 outline-none"
-            >
-              <span className="mx-auto grid h-16 w-16 place-items-center rounded-full border border-[#e8c4c5] bg-white text-[#b31319]">
-                <Icon size={28} strokeWidth={1.6} />
-              </span>
-              <h3
-                className={`mt-4 text-sm font-bold transition-colors duration-500 ${
-                  isActive ? 'text-white' : 'text-[#861015]'
-                }`}
-              >
-                {title}
-              </h3>
-              <p className="sr-only">{text}</p>
-            </article>
-          ))}
+          {categories.map(({ icon: Icon, title, text, to }, i) => (
+  <Link
+    key={title}
+    to={to}
+    onMouseEnter={() => setActiveIndex(i)}
+    onMouseLeave={() => setActiveIndex(null)}
+    onFocus={() => setActiveIndex(i)}
+    onBlur={() => setActiveIndex(null)}
+    className="category-card group block px-2 outline-none"
+  >
+    <span className="mx-auto grid h-16 w-16 place-items-center rounded-full border border-[#e8c4c5] bg-white text-[#b31319]">
+      <Icon size={28} strokeWidth={1.6} />
+    </span>
+    <h3 className={`mt-4 text-sm font-bold transition-colors duration-500 ${isActive ? 'text-white' : 'text-[#861015]'}`}>
+      {title}
+    </h3>
+    <p className="sr-only">{text}</p>
+  </Link>
+))}
         </div>
 
         <Link to="/products"           className="mt-14 inline-block rounded-xl bg-[#b31319] px-10 py-5 text-md font-montserrat font-regular tracking-[.08em] text-white uppercase transition-colors hover:bg-[#861015]">  
