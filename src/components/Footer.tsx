@@ -13,9 +13,9 @@ const currentYear = new Date().getFullYear()
 const quickLinks = [
   { label: 'About', href: '/about' },
   { label: 'What we do', href: '/what-we-do' },
-  { label: 'Products Gallery', href: '/#products' },
-  { label: 'Request A Quote', href: '/#contact' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'Products Gallery', href: '/products' },
+  { label: 'Request A Quote', href: '/request-quote' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 const services = [
@@ -65,7 +65,7 @@ export function Footer() {
   }, [])
 
   return (
-    <footer ref={footerRef} className="bg-[#000000] text-[#fffaf4]">
+    <footer ref={footerRef} className="bg-[#861015] text-[#fffaf4]">
       {/* Tier 1: logo, quick links, locations, social */}
       <div className="mx-auto grid max-w-[1280px] grid-cols-1 gap-12 px-6 pt-16 pb-14 md:grid-cols-4 lg:px-8">
         <div>

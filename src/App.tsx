@@ -10,8 +10,10 @@ import { CategoryPage } from './pages/CategoryPage'
 import { ProductDetailPage } from './pages/ProductDetailPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import { ScrollToTop } from './assets/ScrollToTop'
-import { AboutUsPage } from './pages/Aboutus'
+import { AboutUs } from './pages/Aboutus'
 import { WhatWeDoPage } from './pages/WhatWeDo'
+import {ContactPage} from './pages/Contact'
+import { RequestQuote } from './pages/RequestQuote'
 
 function HomePage() {
   return (
@@ -32,11 +34,13 @@ export default function App() {
       <Routes>
         <Route element={<SiteLayout />}>
           <Route index element={<HomePage />} />
-          <Route path="about" element={<AboutUsPage />} />
+          <Route path="about" element={<AboutUs />} />
           <Route path="what-we-do" element={<WhatWeDoPage />} />
           <Route path="products" element={<ProductsPage />} />
           <Route path="products/:categorySlug" element={<CategoryPage />} />
           <Route path="products/:categorySlug/:productSlug" element={<ProductDetailPage />} />
+          <Route path="contact" element={<ContactPage />} />
+          <Route path="request-quote" element={<RequestQuote />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

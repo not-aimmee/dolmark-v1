@@ -6,8 +6,8 @@ const links = [
   { label: 'About', href: '/about' },
   { label: 'What we do', href: '/what-we-do' },
   { label: 'Products Gallery', href: '/products' },
-  { label: 'Request A Quote', href: '/#contact' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'Request A Quote', href: '/request-quote' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 export function Header() {
@@ -30,8 +30,8 @@ export function Header() {
             <span className="text-[34px] font-nunito font-regular leading-[0.95] tracking-[-0.04em] text-[#8e1015] md:text-[48px]">
               Dolmark
             </span>
-            <span className=" ml-2 text-[18px] font-nunito font-regular tracking-[0.08em] text-[#555555] md:text-[32px]">
-              Exporter
+            <span className=" ml-24 text-[18px] font-nunito font-regular tracking-[0.08em] text-[#555555] md:text-[32px]">
+              Exporters
             </span>
           </div>
         </Link>
