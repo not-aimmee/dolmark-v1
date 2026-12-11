@@ -1,14 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap');
 @import 'tailwindcss';
 @font-face {
-  font-family: 'Nunito';
-  src: url('./assets/fonts/Nunito-Light.otf') format('opentype');
-  font-weight: 300;
+  font-family: 'Boska';
+  src: url('./assets/fonts/Boska-Medium.otf') format('opentype');
+  font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
-@font-face {
+@font-face{
   font-family: 'Nunito';
   src: url('./assets/fonts/Nunito-Regular.otf') format('opentype');
   font-weight: 400;
@@ -20,6 +20,7 @@
 @theme {
   --font-sans: 'DM Sans', sans-serif;
   --font-display: 'Montserrat', sans-serif;
+  --font-boska: 'Boska', sans-serif;
   --font-nunito: 'Nunito', sans-serif;
 }
 
@@ -35,8 +36,7 @@
     background: white;
   }
 
- h1,
-
+h1,
 p {
   font-family: 'Nunito', sans-serif;
   font-weight: 400;

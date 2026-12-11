@@ -7,7 +7,7 @@ export default function Network() {
             <p className="mb-6 text-lg font-regular font-montserrat tracking-[0.18em] text-[#c45135] uppercase">
               Our network
             </p>
-            <h1 className="text-5xl leading-[1.09] font-nunito font-regular tracking-[-0.045em] sm:text-6xl lg:text-7xl">
+            <h1 className="text-5xl leading-[1.09] font-boska font-regular tracking-[-0.045em] sm:text-6xl lg:text-7xl">
               Your needs,
               <br />
               Always first.

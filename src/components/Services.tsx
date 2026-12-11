@@ -39,7 +39,7 @@ export function Services() {
         .story-title {
           margin: 0;
           color: var(--wine);
-          font-family: var(--font-nunito);
+          font-family: var(--font-boska);
           font-size: clamp(52px, 6.6vw, 96px);
           font-weight: 400;
           letter-spacing: -.055em;

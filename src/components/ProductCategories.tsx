@@ -46,8 +46,8 @@ export function ProductCategories() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-[1160px] px-6 font-nunito text-center">
-        <div className="font-nunito">
+      <div className="relative z-10 mx-auto max-w-[1160px] px-6 font-boska text-center">
+        <div className="font-boska">
           <p className={` transition-colors text-3xl duration-500 ${isActive ? '!text-white' : ''}`}>
             Our Catalogue
           </p>

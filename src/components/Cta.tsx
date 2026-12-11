@@ -25,7 +25,7 @@ export function Cta() {
             <p className="text-lg font-dm-sans font-regular tracking-[.2em] text-[#ffc928] uppercase">
               Locate us
             </p>
-            <h2 className="mt-4 max-w-2xl text-[clamp(4rem,6vw,6.5rem)] leading-[1] font-light font-nunito tracking-[-.04em]">
+            <h2 className="mt-4 max-w-2xl text-[clamp(4rem,6vw,6.5rem)] leading-[1] font-light font-boska tracking-[-.04em]">
               Let’s talk business.
             </h2>
           </div>

@@ -27,10 +27,10 @@ export function Header() {
             <span className="self-end pr-1 text-[10px] font-nunito font-light tracking-[0.12em] text-[#777777] md:text-xs">
               EST. 1999
             </span>
-            <span className="text-[34px] font-nunito font-regular leading-[0.95] tracking-[-0.04em] text-[#8e1015] md:text-[48px]">
+            <span className="text-[34px] font-boska font-medium leading-[0.95] tracking-[-0.04em] text-[#8e1015] md:text-[48px]">
               Dolmark
             </span>
-            <span className=" ml-24 text-[18px] font-nunito font-regular tracking-[0.08em] text-[#555555] md:text-[32px]">
+            <span className=" ml-24 text-[18px] font-boska font-medium tracking-[0.04em] text-[#8e1015] md:text-[32px]">
               Exporters
             </span>
           </div>
